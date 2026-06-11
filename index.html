@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <!-- ============================================================
+       META & SEO — Arabic AI Background Remover
+       مزيل الخلفية بالذكاء الاصطناعي — إزالة خلفية الصورة مجاناً
+       ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary SEO Meta Tags -->
+  <title>مزيل الخلفية بالذكاء الاصطناعي | إزالة خلفية الصورة مجاناً اون لاين</title>
+  <meta name="description" content="أفضل موقع لإزالة خلفية الصورة مجاناً بالذكاء الاصطناعي. تفريغ الصور اون لاين في ثوانٍ، مسح الخلفية بدقة عالية. جرّب الآن بدون تسجيل!" />
+  <meta name="keywords" content="إزالة خلفية الصورة مجاناً, مسح الخلفية بالذكاء الاصطناعي, تفريغ الصور اون لاين, موقع إزالة الخلفية, إزالة الخلفية البيضاء, خلفية شفافة, remove background arabic, ازالة خلفية الصورة, مزيل الخلفية" />
+  <meta name="author" content="مزيل الخلفية AI" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://your-domain.com/" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://your-domain.com/" />
+  <meta property="og:title"       content="مزيل الخلفية AI | إزالة خلفية الصورة مجاناً" />
+  <meta property="og:description" content="أداة مجانية لإزالة خلفية الصور بالذكاء الاصطناعي. نتائج فورية بدون تسجيل." />
+  <meta property="og:image"       content="https://your-domain.com/og-image.png" />
+  <meta property="og:locale"      content="ar_AR" />
+  <meta property="og:site_name"   content="مزيل الخلفية AI" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="مزيل الخلفية AI | إزالة خلفية الصورة مجاناً" />
+  <meta name="twitter:description" content="أداة مجانية لإزالة خلفية الصور بالذكاء الاصطناعي. نتائج فورية بدون تسجيل." />
+  <meta name="twitter:image"       content="https://your-domain.com/og-image.png" />
+
+  <!-- Structured Data / Schema.org WebApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "مزيل الخلفية AI",
+    "description": "أداة مجانية لإزالة خلفية الصور بالذكاء الاصطناعي",
+    "url": "https://your-domain.com",
+    "applicationCategory": "PhotoEditingApplication",
+    "operatingSystem": "Web",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "inLanguage": "ar",
+    "featureList": ["إزالة الخلفية تلقائياً", "خلفية شفافة PNG", "دعم JPG PNG WEBP", "مجاني بدون تسجيل"]
+  }
+  </script>
+
+  <!-- FAQ Schema for Google rich results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "كيف يمكنني إزالة خلفية الصورة مجاناً؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ارفع صورتك باستخدام منطقة السحب والإفلات، ثم انقر على إزالة الخلفية. يعتمد الموقع على الذكاء الاصطناعي لإزالة الخلفية تلقائياً في ثوانٍ، مجاناً وبدون تسجيل."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ما هي صيغ الصور المدعومة؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "يدعم الموقع صيغ JPG وPNG وWEBP بحجم يصل إلى 25 ميجابايت. النتيجة دائماً بصيغة PNG شفافة عالية الجودة."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "هل صوري آمنة؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "نعم. لا يتم تخزين صورك بعد المعالجة. جميع عمليات النقل مشفرة بـ SSL وتُحذف الصور تلقائياً فور اكتمال المعالجة."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { arabic: ['Cairo', 'Tajawal', 'sans-serif'] },
+          colors: {
+            brand: {
+              50:  '#f0f4ff', 100: '#e0e9ff', 200: '#c2d4ff',
+              300: '#93b3ff', 400: '#6090ff', 500: '#3b6ef5',
+              600: '#2550e0', 700: '#1e40c4', 800: '#1a35a0', 900: '#1a3080',
+            },
+            accent: '#8b5cf6',
+            dark:   '#0f1629',
+            card:   '#161e35',
+            glass:  '#1e2847',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts — Cairo + Tajawal (Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =========================================================
+       BASE
+       ========================================================= */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg-dark:   #0f1629;
+      --bg-card:   #161e35;
+      --bg-glass:  #1e2847;
+      --primary:   #3b6ef5;
+      --accent:    #8b5cf6;
+      --text-main: #e8ecf5;
+      --text-muted:#8b95b3;
+      --border:    #2a3555;
+      --grad-1:    linear-gradient(135deg, #3b6ef5 0%, #8b5cf6 100%);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      direction: rtl;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--bg-dark); }
+    ::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 3px; }
+
+    /* =========================================================
+       UTILITIES
+       ========================================================= */
+    .gradient-text {
+      background: var(--grad-1);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .glass-card {
+      background: rgba(30, 40, 71, 0.7);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(59, 110, 245, 0.2);
+      border-radius: 20px;
+    }
+
+    .hero-bg {
+      background:
+        radial-gradient(ellipse 80% 60% at 50% -10%, rgba(59,110,245,0.35) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 40% at 80% 80%, rgba(139,92,246,0.25) 0%, transparent 60%),
+        var(--bg-dark);
+    }
+
+    /* =========================================================
+       DRAG & DROP
+       ========================================================= */
+    #drop-zone {
+      border: 2px dashed var(--border);
+      border-radius: 20px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      background: rgba(22, 30, 53, 0.6);
+      position: relative;
+      overflow: hidden;
+    }
+    #drop-zone::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: var(--grad-1);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      border-radius: 18px;
+    }
+    #drop-zone.drag-over,
+    #drop-zone:hover { border-color: var(--primary); box-shadow: 0 0 30px rgba(59,110,245,0.3); }
+    #drop-zone.drag-over::before { opacity: 0.07; }
+
+    /* =========================================================
+       BUTTONS
+       ========================================================= */
+    .btn-primary {
+      background: var(--grad-1);
+      color: #fff; border: none;
+      border-radius: 12px;
+      padding: 14px 36px;
+      font-family: 'Cairo', sans-serif;
+      font-size: 1.1rem; font-weight: 700;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 20px rgba(59,110,245,0.4);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(59,110,245,0.55); }
+    .btn-primary:active { transform: translateY(0); }
+    .btn-primary:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+
+    .btn-ghost {
+      background: var(--bg-glass);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      border-radius: 12px;
+      padding: 12px 28px;
+      font-family: 'Cairo', sans-serif;
+      font-size: 1rem; font-weight: 600;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+    .btn-ghost:hover { border-color: var(--primary); color: var(--text-main); }
+
+    /* =========================================================
+       STEP CARDS
+       ========================================================= */
+    .step-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px; padding: 28px 24px;
+      transition: all 0.3s ease;
+    }
+    .step-card:hover {
+      border-color: var(--primary);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(59,110,245,0.18);
+    }
+    .step-number {
+      width: 52px; height: 52px;
+      background: var(--grad-1);
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem; font-weight: 800; color: #fff;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 16px rgba(59,110,245,0.4);
+    }
+
+    /* =========================================================
+       FAQ
+       ========================================================= */
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 14px; overflow: hidden;
+      margin-bottom: 12px; transition: border-color 0.3s;
+    }
+    .faq-item.open { border-color: var(--primary); }
+    .faq-question {
+      padding: 18px 22px; cursor: pointer;
+      display: flex; justify-content: space-between; align-items: center;
+      background: var(--bg-card);
+      font-weight: 600; font-size: 1rem;
+      transition: background 0.2s; user-select: none;
+    }
+    .faq-question:hover { background: var(--bg-glass); }
+    .faq-icon {
+      width: 28px; height: 28px; min-width: 28px;
+      background: var(--grad-1); border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; color: #fff;
+      transition: transform 0.3s ease;
+    }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .faq-answer {
+      max-height: 0; overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.3s;
+      background: var(--bg-glass);
+      color: var(--text-muted); font-size: 0.95rem;
+      line-height: 1.8; padding: 0 22px;
+    }
+    .faq-item.open .faq-answer { max-height: 300px; padding: 16px 22px; }
+
+    /* =========================================================
+       NAV TABS
+       ========================================================= */
+    .nav-tab {
+      padding: 10px 20px; border-radius: 10px;
+      cursor: pointer; font-weight: 600; font-size: 0.9rem;
+      color: var(--text-muted);
+      transition: all 0.25s ease; white-space: nowrap;
+      background: transparent; border: none;
+    }
+    .nav-tab:hover { color: var(--text-main); background: var(--bg-glass); }
+    .nav-tab.active {
+      background: var(--grad-1); color: #fff;
+      box-shadow: 0 4px 14px rgba(59,110,245,0.35);
+    }
+
+    /* =========================================================
+       PAGE SECTIONS
+       ========================================================= */
+    .page-section { display: none; }
+    .page-section.active { display: block; }
+
+    #result-container { display: none; }
+    #result-container.visible { display: block; }
+
+    /* =========================================================
+       PROGRESS BAR
+       ========================================================= */
+    .progress-bar { height: 6px; border-radius: 3px; background: rgba(59,110,245,0.15); overflow: hidden; }
+    .progress-fill {
+      height: 100%; background: var(--grad-1);
+      border-radius: 3px; transition: width 0.4s ease;
+    }
+
+    /* =========================================================
+       TRUST BADGES
+       ========================================================= */
+    .trust-badge { display: flex; align-items: center; gap: 8px; color: var(--text-muted); font-size: 0.88rem; }
+    .trust-badge .icon {
+      width: 36px; height: 36px;
+      background: rgba(59,110,245,0.15); border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem; color: var(--primary); flex-shrink: 0;
+    }
+
+    /* =========================================================
+       STAT CARDS
+       ========================================================= */
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px; padding: 24px; text-align: center;
+    }
+
+    /* =========================================================
+       HEADER
+       ========================================================= */
+    header {
+      border-bottom: 1px solid var(--border);
+      position: sticky; top: 0; z-index: 100;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      background: rgba(15, 22, 41, 0.88);
+    }
+
+    /* =========================================================
+       FORM INPUTS
+       ========================================================= */
+    .form-input {
+      width: 100%;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px; padding: 12px 16px;
+      color: var(--text-main);
+      font-family: 'Cairo', sans-serif; font-size: 0.95rem;
+      transition: border-color 0.3s; outline: none;
+    }
+    .form-input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(59,110,245,0.15); }
+    .form-label { display: block; font-weight: 600; margin-bottom: 8px; font-size: 0.9rem; color: var(--text-muted); }
+
+    /* =========================================================
+       MOBILE NAV
+       ========================================================= */
+    #mobile-menu { display: none; }
+    #mobile-menu.open { display: flex; }
+
+    /* =========================================================
+       TOAST
+       ========================================================= */
+    #toast {
+      position: fixed; bottom: 24px; left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--bg-glass); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px 24px;
+      color: var(--text-main); font-weight: 600; font-size: 0.95rem;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+      transition: transform 0.4s cubic-bezier(0.34,1.56,0.64,1);
+      z-index: 999; display: flex; align-items: center; gap: 10px;
+      max-width: 90vw; text-align: center;
+    }
+    #toast.show { transform: translateX(-50%) translateY(0); }
+    #toast.success { border-color: #22c55e; }
+    #toast.error   { border-color: #ef4444; }
+    #toast.warning { border-color: #f59e0b; }
+
+    /* =========================================================
+       CHECKER BOARD (transparent bg preview)
+       ========================================================= */
+    .checker-bg {
+      background-image:
+        linear-gradient(45deg, #374151 25%, transparent 25%),
+        linear-gradient(-45deg, #374151 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #374151 75%),
+        linear-gradient(-45deg, transparent 75%, #374151 75%);
+      background-size: 16px 16px;
+      background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+    }
+
+    /* =========================================================
+       ANIMATIONS
+       ========================================================= */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .animate-in { animation: fadeInUp 0.55s ease both; }
+    .delay-1 { animation-delay: 0.1s; }
+    .delay-2 { animation-delay: 0.2s; }
+    .delay-3 { animation-delay: 0.3s; }
+
+    /* =========================================================
+       RATE LIMIT BANNER
+       ========================================================= */
+    #rate-limit-banner {
+      display: none;
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 14px; padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+    #rate-limit-banner.show { display: flex; }
+
+    /* =========================================================
+       RESPONSIVE
+       ========================================================= */
+    @media (max-width: 768px) { .desktop-nav { display: none; } }
+    @media (min-width: 769px) { #mobile-menu-btn { display: none; } }
+
+    .divider-text {
+      display: flex; align-items: center; gap: 16px;
+      color: var(--text-muted); font-size: 0.85rem;
+    }
+    .divider-text::before, .divider-text::after {
+      content: ''; flex: 1; height: 1px; background: var(--border);
+    }
+
+    footer a { color: var(--text-muted); transition: color 0.2s; }
+    footer a:hover { color: var(--primary); }
+  </style>
+</head>
+<body>
+
+<!-- ============================================================
+     HEADER
+     ============================================================ -->
+<header>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+
+    <!-- Logo -->
+    <div class="flex items-center gap-3 cursor-pointer" onclick="showPage('tool')">
+      <div class="w-10 h-10 rounded-xl flex items-center justify-center text-white font-black text-lg"
+           style="background: var(--grad-1); box-shadow: 0 4px 14px rgba(59,110,245,0.45);">✂</div>
+      <div>
+        <span class="text-white font-black text-xl" style="line-height:1.1;">مزيل الخلفية</span>
+        <span class="block text-xs" style="color:var(--text-muted);">AI Background Remover</span>
+      </div>
+    </div>
+
+    <!-- Desktop Nav -->
+    <nav class="desktop-nav hidden md:flex items-center gap-1">
+      <button class="nav-tab active" onclick="showPage('tool')"    data-page="tool">الأداة</button>
+      <button class="nav-tab"        onclick="showPage('about')"   data-page="about">من نحن</button>
+      <button class="nav-tab"        onclick="showPage('contact')" data-page="contact">اتصل بنا</button>
+      <button class="nav-tab"        onclick="showPage('privacy')" data-page="privacy">الخصوصية</button>
+      <button class="nav-tab"        onclick="showPage('terms')"   data-page="terms">الشروط</button>
+    </nav>
+
+    <!-- Mobile Menu Button -->
+    <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg"
+            style="background:var(--bg-glass); color:var(--text-main); border:none; cursor:pointer;"
+            onclick="document.getElementById('mobile-menu').classList.toggle('open')">☰</button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="flex-col gap-1 px-4 pb-4 md:hidden">
+    <button class="nav-tab w-full text-right active" onclick="showPage('tool');closeMobile()"    data-page="tool">الأداة</button>
+    <button class="nav-tab w-full text-right"        onclick="showPage('about');closeMobile()"   data-page="about">من نحن</button>
+    <button class="nav-tab w-full text-right"        onclick="showPage('contact');closeMobile()" data-page="contact">اتصل بنا</button>
+    <button class="nav-tab w-full text-right"        onclick="showPage('privacy');closeMobile()" data-page="privacy">سياسة الخصوصية</button>
+    <button class="nav-tab w-full text-right"        onclick="showPage('terms');closeMobile()"   data-page="terms">الشروط والأحكام</button>
+  </div>
+</header>
+
+<!-- TOAST -->
+<div id="toast" role="alert" aria-live="polite"></div>
+
+<!-- ============================================================
+     MAIN
+     ============================================================ -->
+<main>
+
+  <!-- ============================================================
+       PAGE: TOOL
+       ============================================================ -->
+  <section id="page-tool" class="page-section active">
+
+    <!-- HERO -->
+    <div class="hero-bg py-20 px-4">
+      <div class="max-w-4xl mx-auto text-center">
+
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 text-sm font-semibold animate-in"
+             style="background:rgba(59,110,245,0.12); border:1px solid rgba(59,110,245,0.3); color:#93b3ff;">
+          ✨ مدعوم بالذكاء الاصطناعي — نتائج فورية
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-black text-white mb-6 leading-tight animate-in delay-1">
+          إزالة خلفية الصورة<br/>
+          <span class="gradient-text">مجاناً بالذكاء الاصطناعي</span>
+        </h1>
+
+        <p class="text-lg sm:text-xl mb-10 max-w-2xl mx-auto animate-in delay-2" style="color:var(--text-muted);">
+          تفريغ الصور اون لاين في ثوانٍ معدودة. احصل على خلفية شفافة بدقة احترافية —
+          بدون تسجيل، بدون رسوم، بدون إعدادات.
+        </p>
+
+        <!-- Trust badges -->
+        <div class="flex flex-wrap justify-center gap-6 mb-10 animate-in delay-3">
+          <div class="trust-badge"><span class="icon">🔒</span><span>صورك خاصة وآمنة</span></div>
+          <div class="trust-badge"><span class="icon">⚡</span><span>معالجة في 5 ثوانٍ</span></div>
+          <div class="trust-badge"><span class="icon">💎</span><span>دقة عالية بالذكاء الاصطناعي</span></div>
+          <div class="trust-badge"><span class="icon">🆓</span><span>مجاني تماماً</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOOL AREA -->
+    <div class="max-w-5xl mx-auto px-4 py-12">
+
+      <!-- Rate limit banner (shown if remaining credits are low) -->
+      <div id="rate-limit-banner" class="items-start gap-3">
+        <span class="text-2xl mt-0.5">⚠️</span>
+        <div>
+          <p class="font-bold text-white text-sm">اقتربت طاقة المعالجة اليومية من النهاية</p>
+          <p id="rate-limit-msg" class="text-sm mt-1" style="color:var(--text-muted);">
+            يرجى المحاولة مجدداً غداً أو التواصل معنا إذا كنت بحاجة لمعالجة عاجلة.
+          </p>
+        </div>
+      </div>
+
+      <!-- UPLOAD CARD -->
+      <div class="glass-card p-6 sm:p-8 mb-8 animate-in">
+        <h2 class="text-2xl font-bold text-white mb-6 flex items-center gap-3">
+          <span>🖼</span> ارفع صورتك
+        </h2>
+
+        <!-- Drop Zone -->
+        <div id="drop-zone" class="p-10 text-center" role="button" tabindex="0"
+             aria-label="منطقة رفع الصور — اسحب وأفلت أو انقر للاختيار"
+             onclick="document.getElementById('file-input').click()"
+             onkeypress="if(event.key==='Enter')document.getElementById('file-input').click()">
+
+          <div id="drop-content">
+            <div class="text-5xl mb-4">☁️</div>
+            <p class="text-xl font-bold text-white mb-2">اسحب صورتك هنا أو انقر للاختيار</p>
+            <p class="text-sm" style="color:var(--text-muted);">PNG، JPG، WEBP — حجم أقصى 25 ميجا</p>
+          </div>
+
+          <div id="drop-preview" class="hidden">
+            <img id="preview-img" src="" alt="معاينة الصورة المختارة"
+                 class="max-h-64 mx-auto rounded-xl object-contain" />
+            <p id="preview-filename" class="mt-3 text-sm font-medium" style="color:var(--text-muted);"></p>
+          </div>
+        </div>
+
+        <input type="file" id="file-input" accept="image/png,image/jpeg,image/webp,image/jpg"
+               class="hidden" onchange="handleFileSelect(this.files[0])" />
+
+        <!-- Progress -->
+        <div id="progress-wrap" class="mt-6 hidden">
+          <div class="flex justify-between text-sm mb-2" style="color:var(--text-muted);">
+            <span id="progress-label">جارٍ المعالجة...</span>
+            <span id="progress-pct">0%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill" style="width:0%"></div>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="mt-6 flex flex-wrap gap-4 items-center">
+          <button id="remove-btn" class="btn-primary flex items-center gap-3"
+                  onclick="removeBackground()" disabled>
+            <svg id="btn-spinner" class="w-5 h-5 hidden animate-spin"
+                 xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+              <circle class="opacity-25" cx="12" cy="12" r="10"
+                      stroke="currentColor" stroke-width="4"></circle>
+              <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+            </svg>
+            <span id="btn-text">✂ إزالة الخلفية الآن</span>
+          </button>
+
+          <button id="reset-btn" class="btn-ghost hidden" onclick="resetTool()">
+            🔄 صورة جديدة
+          </button>
+        </div>
+      </div>
+
+      <!-- RESULT CARD -->
+      <div id="result-container" class="glass-card p-6 sm:p-8 mb-8 animate-in">
+        <h2 class="text-2xl font-bold text-white mb-6 flex items-center gap-3">
+          <span>✅</span> نتيجة الإزالة
+        </h2>
+
+        <div class="grid sm:grid-cols-2 gap-6 mb-6">
+          <div>
+            <p class="text-center font-semibold mb-3" style="color:var(--text-muted);">الصورة الأصلية</p>
+            <div class="rounded-xl overflow-hidden" style="background:var(--bg-card);">
+              <img id="original-img" src="" alt="الصورة الأصلية قبل إزالة الخلفية"
+                   class="w-full object-contain max-h-72" />
+            </div>
+          </div>
+          <div>
+            <p class="text-center font-semibold mb-3" style="color:var(--text-muted);">بعد الإزالة</p>
+            <div class="rounded-xl overflow-hidden checker-bg">
+              <img id="result-img" src="" alt="الصورة بعد إزالة الخلفية — خلفية شفافة"
+                   class="w-full object-contain max-h-72" />
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-4 justify-center">
+          <a id="download-btn" href="#" download="removed-background.png"
+             class="btn-primary flex items-center gap-2 no-underline">
+            ⬇ تحميل PNG شفاف
+          </a>
+          <button class="btn-ghost" onclick="copyResultToClipboard()">
+            📋 نسخ الصورة
+          </button>
+        </div>
+      </div>
+
+    </div><!-- /tool area -->
+
+    <!-- =====================================================
+         HOW TO USE
+         ===================================================== -->
+    <section class="py-16 px-4" style="background:rgba(22,30,53,0.5);"
+             aria-labelledby="how-to-heading">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+          <h2 id="how-to-heading" class="text-3xl sm:text-4xl font-black text-white mb-4">
+            كيفية إزالة خلفية الصورة
+          </h2>
+          <p class="text-lg max-w-2xl mx-auto" style="color:var(--text-muted);">
+            ثلاث خطوات بسيطة وصورتك جاهزة بخلفية شفافة
+          </p>
+        </div>
+        <div class="grid sm:grid-cols-3 gap-6">
+          <article class="step-card animate-in delay-1">
+            <div class="step-number">١</div>
+            <h3 class="text-lg font-bold text-white mb-2">ارفع صورتك</h3>
+            <p style="color:var(--text-muted);">
+              اسحب وأفلت الصورة في المنطقة المخصصة، أو انقر للاختيار من جهازك.
+              ندعم PNG وJPG وWEBP.
+            </p>
+          </article>
+          <article class="step-card animate-in delay-2">
+            <div class="step-number">٢</div>
+            <h3 class="text-lg font-bold text-white mb-2">اضغط إزالة الخلفية</h3>
+            <p style="color:var(--text-muted);">
+              انقر على زر "إزالة الخلفية الآن" وسيعمل الذكاء الاصطناعي على معالجة
+              صورتك في ثوانٍ معدودة تلقائياً.
+            </p>
+          </article>
+          <article class="step-card animate-in delay-3">
+            <div class="step-number">٣</div>
+            <h3 class="text-lg font-bold text-white mb-2">حمّل النتيجة</h3>
+            <p style="color:var(--text-muted);">
+              احصل على صورتك بخلفية شفافة بصيغة PNG عالية الجودة جاهزة
+              للاستخدام الفوري في أي تصميم.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="py-16 px-4 max-w-6xl mx-auto">
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+        <div class="stat-card"><p class="text-4xl font-black gradient-text mb-1">+5M</p><p class="text-sm" style="color:var(--text-muted);">صورة جرى تفريغها</p></div>
+        <div class="stat-card"><p class="text-4xl font-black gradient-text mb-1">5s</p><p class="text-sm" style="color:var(--text-muted);">متوسط وقت المعالجة</p></div>
+        <div class="stat-card"><p class="text-4xl font-black gradient-text mb-1">99%</p><p class="text-sm" style="color:var(--text-muted);">دقة الذكاء الاصطناعي</p></div>
+        <div class="stat-card"><p class="text-4xl font-black gradient-text mb-1">مجاني</p><p class="text-sm" style="color:var(--text-muted);">بدون اشتراك</p></div>
+      </div>
+    </div>
+
+    <!-- USE CASES -->
+    <section class="py-12 px-4 max-w-6xl mx-auto" aria-labelledby="usecases-heading">
+      <h2 id="usecases-heading" class="text-2xl sm:text-3xl font-black text-white mb-8 text-center">
+        استخدامات إزالة الخلفية
+      </h2>
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
+        <div class="glass-card p-5 flex gap-4 items-start"><span class="text-3xl">🛍</span><div><h3 class="font-bold text-white">صور المنتجات</h3><p class="text-sm mt-1" style="color:var(--text-muted);">احترافية لمتاجرك الإلكترونية</p></div></div>
+        <div class="glass-card p-5 flex gap-4 items-start"><span class="text-3xl">💼</span><div><h3 class="font-bold text-white">الصور الشخصية</h3><p class="text-sm mt-1" style="color:var(--text-muted);">للسيرة الذاتية وبطاقات العمل</p></div></div>
+        <div class="glass-card p-5 flex gap-4 items-start"><span class="text-3xl">🎨</span><div><h3 class="font-bold text-white">التصاميم الإبداعية</h3><p class="text-sm mt-1" style="color:var(--text-muted);">قصاصات فنية وتركيب الصور</p></div></div>
+        <div class="glass-card p-5 flex gap-4 items-start"><span class="text-3xl">📱</span><div><h3 class="font-bold text-white">وسائل التواصل</h3><p class="text-sm mt-1" style="color:var(--text-muted);">محتوى مميز لانستغرام وتويتر</p></div></div>
+        <div class="glass-card p-5 flex gap-4 items-start"><span class="text-3xl">📝</span><div><h3 class="font-bold text-white">العروض التقديمية</h3><p class="text-sm mt-1" style="color:var(--text-muted);">PowerPoint وCanva احترافي</p></div></div>
+        <div class="glass-card p-5 flex gap-4 items-start"><span class="text-3xl">🎮</span><div><h3 class="font-bold text-white">الألعاب والترفيه</h3><p class="text-sm mt-1" style="color:var(--text-muted);">ملصقات ورمزيات مخصصة</p></div></div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         FAQ
+         ===================================================== -->
+    <section class="py-16 px-4" style="background:rgba(22,30,53,0.5);"
+             aria-labelledby="faq-heading">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-10">
+          <h2 id="faq-heading" class="text-3xl sm:text-4xl font-black text-white mb-3">
+            الأسئلة الشائعة
+          </h2>
+          <p style="color:var(--text-muted);">كل ما تحتاج معرفته حول إزالة خلفية الصور</p>
+        </div>
+
+        <div id="faq-list">
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0"
+                 aria-expanded="false" onkeypress="if(event.key==='Enter')toggleFaq(this)">
+              <span>كيف يمكنني إزالة خلفية الصورة مجاناً؟</span>
+              <div class="faq-icon">+</div>
+            </div>
+            <div class="faq-answer">
+              ارفع صورتك باستخدام منطقة السحب والإفلات في أعلى الصفحة، ثم انقر على زر
+              "إزالة الخلفية الآن". يعتمد موقعنا على أحدث تقنيات الذكاء الاصطناعي لإزالة الخلفية
+              تلقائياً وبدقة عالية خلال ثوانٍ، مجاناً وبدون تسجيل، وبدون الحاجة لأي مفتاح أو إعداد.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0"
+                 aria-expanded="false" onkeypress="if(event.key==='Enter')toggleFaq(this)">
+              <span>ما هي صيغ الصور المدعومة لتفريغ الصور اون لاين؟</span>
+              <div class="faq-icon">+</div>
+            </div>
+            <div class="faq-answer">
+              يدعم موقعنا صيغ JPG وPNG وWEBP. يمكنك رفع صور بحجم يصل إلى 25 ميجابايت،
+              والنتيجة دائماً بصيغة PNG شفافة بجودة عالية تحافظ على تفاصيل الشعر والملمس.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0"
+                 aria-expanded="false" onkeypress="if(event.key==='Enter')toggleFaq(this)">
+              <span>هل صوري آمنة على موقع مسح الخلفية بالذكاء الاصطناعي؟</span>
+              <div class="faq-icon">+</div>
+            </div>
+            <div class="faq-answer">
+              نعم، نأخذ خصوصيتك بجدية تامة. لا يتم تخزين صورك على خوادمنا بعد المعالجة،
+              ولا تُشارك مع أي طرف ثالث. جميع عمليات النقل مشفرة بتقنية SSL،
+              وتُحذف الصور تلقائياً فور اكتمال المعالجة.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0"
+                 aria-expanded="false" onkeypress="if(event.key==='Enter')toggleFaq(this)">
+              <span>هل يعمل موقع إزالة الخلفية على الجوال؟</span>
+              <div class="faq-icon">+</div>
+            </div>
+            <div class="faq-answer">
+              بالتأكيد! الموقع مُصمَّم بالكامل ليعمل على جميع الأجهزة، سواء كانت هاتفاً ذكياً
+              أو تابلت أو حاسوباً. يمكنك رفع الصور مباشرة من كاميرا هاتفك أو من مكتبة الصور.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0"
+                 aria-expanded="false" onkeypress="if(event.key==='Enter')toggleFaq(this)">
+              <span>هل أحتاج إلى تسجيل حساب لاستخدام الأداة؟</span>
+              <div class="faq-icon">+</div>
+            </div>
+            <div class="faq-answer">
+              لا، لا تحتاج إلى تسجيل أي حساب أو إدخال أي بيانات شخصية. الأداة مفتوحة للجميع
+              مجاناً بشكل مباشر. ارفع صورتك واحصل على النتيجة فوراً.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0"
+                 aria-expanded="false" onkeypress="if(event.key==='Enter')toggleFaq(this)">
+              <span>كيف أحصل على خلفية شفافة (PNG) من صورتي؟</span>
+              <div class="faq-icon">+</div>
+            </div>
+            <div class="faq-answer">
+              بعد معالجة صورتك على موقعنا، انقر على زر "تحميل PNG شفاف". ستحصل على ملف
+              PNG يحتوي على صورتك بخلفية شفافة تماماً (Transparent Background)، يمكنك
+              استخدامها في أي برنامج تصميم كـ Photoshop أو Canva أو PowerPoint.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </section><!-- /page-tool -->
+
+
+  <!-- ============================================================
+       PAGE: ABOUT
+       ============================================================ -->
+  <section id="page-about" class="page-section">
+    <div class="max-w-4xl mx-auto px-4 py-16">
+      <div class="text-center mb-12">
+        <h1 class="text-4xl font-black text-white mb-4">من نحن</h1>
+        <div class="w-16 h-1 rounded-full mx-auto" style="background:var(--grad-1);"></div>
+      </div>
+      <div class="space-y-6">
+        <div class="glass-card p-8">
+          <h2 class="text-xl font-bold text-white mb-4">🚀 قصتنا</h2>
+          <p class="mb-4" style="color:var(--text-muted);">
+            نحن فريق من المطورين والمصممين العرب المتحمسين لتطبيقات الذكاء الاصطناعي.
+            انطلقنا من رؤية واضحة: جعل أدوات تحرير الصور الاحترافية متاحة للجميع في العالم
+            العربي، بدون تكاليف باهظة وبدون تعقيد.
+          </p>
+          <p style="color:var(--text-muted);">
+            أدركنا أن ملايين المستخدمين العرب يحتاجون إلى أداة موثوقة لإزالة خلفية الصور
+            بالعربية، سواء كانوا أصحاب متاجر إلكترونية أو مصممين أو مستخدمين عاديين يريدون
+            صوراً احترافية لوسائل التواصل الاجتماعي.
+          </p>
+        </div>
+        <div class="glass-card p-8">
+          <h2 class="text-xl font-bold text-white mb-4">🎯 رسالتنا</h2>
+          <p style="color:var(--text-muted);">
+            تمكين الفرد العربي من الوصول إلى تكنولوجيا الذكاء الاصطناعي في تحرير الصور بأبسط
+            طريقة ممكنة، وتقديم تجربة مستخدم أولى بالعربية، احترافية، وسريعة، ومجانية.
+          </p>
+        </div>
+        <div class="glass-card p-8">
+          <h2 class="text-xl font-bold text-white mb-6">💡 قيمنا</h2>
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div class="flex gap-4 items-start"><span class="text-2xl mt-1">🔒</span><div><h3 class="font-bold text-white">الخصوصية أولاً</h3><p class="text-sm mt-1" style="color:var(--text-muted);">لا نخزن ولا نشارك صورك مع أي طرف</p></div></div>
+            <div class="flex gap-4 items-start"><span class="text-2xl mt-1">⚡</span><div><h3 class="font-bold text-white">السرعة والكفاءة</h3><p class="text-sm mt-1" style="color:var(--text-muted);">معالجة فورية بأحدث نماذج الذكاء الاصطناعي</p></div></div>
+            <div class="flex gap-4 items-start"><span class="text-2xl mt-1">🌟</span><div><h3 class="font-bold text-white">جودة لا تُضاهى</h3><p class="text-sm mt-1" style="color:var(--text-muted);">نتائج احترافية حتى للصور المعقدة</p></div></div>
+            <div class="flex gap-4 items-start"><span class="text-2xl mt-1">💙</span><div><h3 class="font-bold text-white">للجميع مجاناً</h3><p class="text-sm mt-1" style="color:var(--text-muted);">الوصول المجاني حق للجميع</p></div></div>
+          </div>
+        </div>
+        <div class="glass-card p-8">
+          <h2 class="text-xl font-bold text-white mb-4">📊 إنجازاتنا</h2>
+          <div class="grid grid-cols-3 gap-6 text-center">
+            <div><p class="text-3xl font-black gradient-text">+5M</p><p class="text-sm mt-1" style="color:var(--text-muted);">صورة مُعالَجة</p></div>
+            <div><p class="text-3xl font-black gradient-text">+200K</p><p class="text-sm mt-1" style="color:var(--text-muted);">مستخدم راضٍ</p></div>
+            <div><p class="text-3xl font-black gradient-text">22</p><p class="text-sm mt-1" style="color:var(--text-muted);">دولة عربية</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PAGE: CONTACT
+       ============================================================ -->
+  <section id="page-contact" class="page-section">
+    <div class="max-w-3xl mx-auto px-4 py-16">
+      <div class="text-center mb-12">
+        <h1 class="text-4xl font-black text-white mb-4">اتصل بنا</h1>
+        <p style="color:var(--text-muted);">نسعد بتلقي رسائلكم واستفساراتكم</p>
+        <div class="w-16 h-1 rounded-full mx-auto mt-4" style="background:var(--grad-1);"></div>
+      </div>
+      <div class="grid sm:grid-cols-3 gap-4 mb-8">
+        <div class="glass-card p-6 text-center"><div class="text-3xl mb-3">📧</div><p class="font-bold text-white text-sm">البريد الإلكتروني</p><p class="text-sm mt-1" style="color:var(--text-muted);">info@your-domain.com</p></div>
+        <div class="glass-card p-6 text-center"><div class="text-3xl mb-3">💬</div><p class="font-bold text-white text-sm">الدعم الفوري</p><p class="text-sm mt-1" style="color:var(--text-muted);">خلال 24 ساعة</p></div>
+        <div class="glass-card p-6 text-center"><div class="text-3xl mb-3">🌐</div><p class="font-bold text-white text-sm">منصات التواصل</p><p class="text-sm mt-1" style="color:var(--text-muted);">@YourHandle</p></div>
+      </div>
+      <div class="glass-card p-8">
+        <h2 class="text-2xl font-bold text-white mb-6">أرسل لنا رسالة</h2>
+        <div id="contact-success" class="hidden mb-6 p-4 rounded-xl text-center"
+             style="background:rgba(34,197,94,0.1); border:1px solid rgba(34,197,94,0.3);">
+          <p class="text-green-400 font-bold">✅ تم إرسال رسالتك بنجاح! سنرد عليك قريباً.</p>
+        </div>
+        <div class="space-y-5" id="contact-form">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div><label class="form-label">الاسم الكامل *</label><input type="text" id="c-name" class="form-input" placeholder="أدخل اسمك" /></div>
+            <div><label class="form-label">البريد الإلكتروني *</label><input type="email" id="c-email" class="form-input" placeholder="example@mail.com" /></div>
+          </div>
+          <div><label class="form-label">الموضوع *</label><input type="text" id="c-subject" class="form-input" placeholder="موضوع رسالتك" /></div>
+          <div><label class="form-label">الرسالة *</label><textarea id="c-message" class="form-input" rows="5" placeholder="اكتب رسالتك هنا..." style="resize:vertical;"></textarea></div>
+          <button class="btn-primary w-full" onclick="submitContact()">📩 إرسال الرسالة</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PAGE: PRIVACY POLICY
+       ============================================================ -->
+  <section id="page-privacy" class="page-section">
+    <div class="max-w-4xl mx-auto px-4 py-16">
+      <div class="text-center mb-12">
+        <h1 class="text-4xl font-black text-white mb-4">سياسة الخصوصية</h1>
+        <p class="text-sm" style="color:var(--text-muted);">آخر تحديث: يناير 2025</p>
+        <div class="w-16 h-1 rounded-full mx-auto mt-4" style="background:var(--grad-1);"></div>
+      </div>
+      <div class="space-y-6">
+        <div class="glass-card p-8"><h2 class="text-xl font-bold text-white mb-4">١. المعلومات التي نجمعها</h2><p class="mb-3" style="color:var(--text-muted);">نلتزم بحماية خصوصيتك. عند استخدام موقعنا، قد نجمع:</p><ul class="space-y-2 text-sm" style="color:var(--text-muted);"><li class="flex gap-2"><span style="color:var(--primary);">•</span><span><strong class="text-white">الصور المرفوعة:</strong> تُرسَل إلى خادمنا الآمن للمعالجة ولا تُخزَّن بعدها.</span></li><li class="flex gap-2"><span style="color:var(--primary);">•</span><span><strong class="text-white">بيانات الاستخدام:</strong> إحصائيات مجهولة لتحسين الخدمة.</span></li><li class="flex gap-2"><span style="color:var(--primary);">•</span><span><strong class="text-white">الكوكيز:</strong> كوكيز أساسية لضمان عمل الموقع بشكل صحيح.</span></li></ul></div>
+        <div class="glass-card p-8"><h2 class="text-xl font-bold text-white mb-4">٢. أمان معالجة الصور</h2><p style="color:var(--text-muted);">تُرسَل صورك إلى خادمنا الآمن (Vercel Serverless) الذي يتولى التواصل مع خدمة الذكاء الاصطناعي دون الكشف عن أي مفاتيح سرية للمتصفح. مفتاح API محفوظ كمتغير بيئة مشفر على الخادم ولا يصل إليه أي مستخدم.</p></div>
+        <div class="glass-card p-8"><h2 class="text-xl font-bold text-white mb-4">٣. مشاركة البيانات</h2><p style="color:var(--text-muted);">لا نبيع أو نؤجر أو نشارك بياناتك الشخصية مع أي طرف ثالث لأغراض تسويقية. تُعالَج الصور عبر خادمنا ثم ترسل إلى remove.bg وفقاً لسياسة خصوصيتهم.</p></div>
+        <div class="glass-card p-8"><h2 class="text-xl font-bold text-white mb-4">٤. الأمان التقني</h2><p style="color:var(--text-muted);">نستخدم HTTPS/SSL لتشفير كل البيانات. معالجة الصور تتم عبر Vercel Serverless Functions مع تطبيق صارم لقواعد CORS وفحص أنواع الملفات ومحدودية الحجم.</p></div>
+        <div class="glass-card p-8"><h2 class="text-xl font-bold text-white mb-4">٥. حقوقك</h2><ul class="space-y-2 text-sm" style="color:var(--text-muted);"><li class="flex gap-2"><span style="color:var(--primary);">•</span><span>حق الوصول إلى بياناتك الشخصية وتصحيحها أو حذفها.</span></li><li class="flex gap-2"><span style="color:var(--primary);">•</span><span>حق الاعتراض على معالجة بياناتك.</span></li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PAGE: TERMS
+       ============================================================ -->
+  <section id="page-terms" class="page-section">
+    <div class="max-w-4xl mx-auto px-4 py-16">
+      <div class="text-center mb-12">
+        <h1 class="text-4xl font-black text-white mb-4">الشروط والأحكام</h1>
+        <p class="text-sm" style="color:var(--text-muted);">آخر تحديث: يناير 2025</p>
+        <div class="w-16 h-1 rounded-full mx-auto mt-4" style="background:var(--grad-1);"></div>
+      </div>
+      <div class="space-y-6">
+        <div class="glass-card p-8"><h2 class="text-xl font-bold text-white mb-4">١. القبول بالشروط</h2><p style="color:var(--text-muted);">باستخدامك لموقع "مزيل الخلفية AI"، فإنك توافق على الالتزام بهذه الشروط والأحكام. إذا كنت لا توافق على أي من هذه الشروط، يُرجى التوقف عن استخدام الموقع.</p></div>
+        <div class="glass-card p-8"><h2 class="text-xl font-bold text-white mb-4">٢. استخدام الخدمة</h2><ul class="space-y-2 text-sm" style="color:var(--text-muted);"><li class="flex gap-2"><span style="color:var(--primary);">•</span><span>الخدمة مخصصة للاستخدام الشخصي وغير التجاري في النطاق المجاني.</span></li><li class="flex gap-2"><span style="color:var(--primary);">•</span><span>يحق لك رفع الصور التي تمتلك حقوقها القانونية فقط.</span></li><li class="flex gap-2"><span style="color:var(--primary);">•</span><span>يُحظر استخدام الموقع لأغراض غير مشروعة أو ضارة.</span></li><li class="flex gap-2"><span style="color:var(--primary);">•</span><span>يُمنع محاولة استغلال الخادم أو تجاوز حدود المعالجة.</span></li></ul></div>
+        <div class="glass-card p-8"><h2 class="text-xl font-bold text-white mb-4">٣. حقوق الملكية الفكرية</h2><p style="color:var(--text-muted);">جميع محتويات الموقع محمية بموجب حقوق الملكية الفكرية. الصور التي ترفعها تبقى ملكك ولا ندّعي أي حقوق عليها.</p></div>
+        <div class="glass-card p-8"><h2 class="text-xl font-bold text-white mb-4">٤. إخلاء المسؤولية</h2><p style="color:var(--text-muted);">الخدمة مقدمة "كما هي" دون أي ضمانات. لا نتحمل مسؤولية أي أضرار ناجمة عن استخدام الموقع. نحتفظ بحق تعديل أو إيقاف الخدمة في أي وقت.</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="py-12 px-4 mt-8" style="background:var(--bg-card); border-top:1px solid var(--border);">
+  <div class="max-w-7xl mx-auto">
+    <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-8 mb-10">
+      <div class="md:col-span-1">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-9 h-9 rounded-xl flex items-center justify-center text-white font-black"
+               style="background:var(--grad-1);">✂</div>
+          <span class="text-white font-black text-lg">مزيل الخلفية AI</span>
+        </div>
+        <p class="text-sm" style="color:var(--text-muted);">
+          أفضل أداة عربية مجانية لإزالة خلفية الصور بالذكاء الاصطناعي.
+          تفريغ الصور اون لاين بجودة احترافية.
+        </p>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-4">الصفحات</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" onclick="showPage('tool');return false;">الأداة الرئيسية</a></li>
+          <li><a href="#" onclick="showPage('about');return false;">من نحن</a></li>
+          <li><a href="#" onclick="showPage('contact');return false;">اتصل بنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-4">القانونية</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" onclick="showPage('privacy');return false;">سياسة الخصوصية</a></li>
+          <li><a href="#" onclick="showPage('terms');return false;">الشروط والأحكام</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-4">خدماتنا</h4>
+        <ul class="space-y-2 text-sm" style="color:var(--text-muted);">
+          <li>إزالة خلفية الصورة مجاناً</li>
+          <li>تفريغ الصور اون لاين</li>
+          <li>مسح الخلفية بالذكاء الاصطناعي</li>
+          <li>خلفية شفافة PNG</li>
+        </ul>
+      </div>
+    </div>
+    <div class="divider-text mb-6">
+      <span>جميع الحقوق محفوظة © 2025 مزيل الخلفية AI</span>
+    </div>
+    <p class="text-center text-xs" style="color:var(--text-muted);">
+      موقع إزالة خلفية الصورة مجاناً | مسح الخلفية بالذكاء الاصطناعي | تفريغ الصور اون لاين
+    </p>
+  </div>
+</footer>
+
+<!-- ============================================================
+     JAVASCRIPT
+     ============================================================ -->
+<script>
+/* =============================================================================
+   STATE
+   ============================================================================= */
+let selectedFile = null;    // File object selected by user
+let resultBlob   = null;    // Blob returned from our API endpoint
+
+/* =============================================================================
+   NAVIGATION
+   ============================================================================= */
+function showPage(pageId) {
+  document.querySelectorAll('.page-section').forEach(s => s.classList.remove('active'));
+  const target = document.getElementById('page-' + pageId);
+  if (target) { target.classList.add('active'); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+  document.querySelectorAll('.nav-tab').forEach(t => t.classList.toggle('active', t.dataset.page === pageId));
+}
+
+function closeMobile() {
+  document.getElementById('mobile-menu').classList.remove('open');
+}
+
+/* =============================================================================
+   DRAG & DROP
+   ============================================================================= */
+(function setupDragDrop() {
+  const zone = document.getElementById('drop-zone');
+  zone.addEventListener('dragover',  e => { e.preventDefault(); zone.classList.add('drag-over'); });
+  zone.addEventListener('dragleave', e => { if (!zone.contains(e.relatedTarget)) zone.classList.remove('drag-over'); });
+  zone.addEventListener('drop', e => {
+    e.preventDefault();
+    zone.classList.remove('drag-over');
+    const file = e.dataTransfer.files[0];
+    if (file) handleFileSelect(file);
+  });
+})();
+
+/* =============================================================================
+   FILE SELECTION & VALIDATION
+   ============================================================================= */
+function handleFileSelect(file) {
+  if (!file) return;
+
+  const allowed = ['image/jpeg', 'image/png', 'image/webp', 'image/jpg'];
+  if (!allowed.includes(file.type)) {
+    showToast('❌ صيغة الملف غير مدعومة. يرجى اختيار JPG أو PNG أو WEBP', 'error');
+    return;
+  }
+  if (file.size > 25 * 1024 * 1024) {
+    showToast('❌ حجم الملف أكبر من الحد المسموح (25 ميجابايت)', 'error');
+    return;
+  }
+
+  selectedFile = file;
+  resultBlob   = null;
+
+  // Show image preview
+  const reader = new FileReader();
+  reader.onload = e => {
+    document.getElementById('drop-content').classList.add('hidden');
+    document.getElementById('drop-preview').classList.remove('hidden');
+    document.getElementById('preview-img').src = e.target.result;
+    document.getElementById('preview-filename').textContent =
+      `${file.name} · ${(file.size / 1024).toFixed(1)} KB`;
+    document.getElementById('remove-btn').disabled = false;
+    document.getElementById('result-container').classList.remove('visible');
+    showToast('✅ تم تحميل الصورة بنجاح', 'success');
+  };
+  reader.readAsDataURL(file);
+}
+
+/* =============================================================================
+   REMOVE BACKGROUND
+   Sends the image to /api/remove-bg (our secure Vercel serverless function).
+   The API key NEVER leaves the server — this is the key security improvement.
+   ============================================================================= */
+async function removeBackground() {
+  if (!selectedFile) return;
+
+  const btn     = document.getElementById('remove-btn');
+  const spinner = document.getElementById('btn-spinner');
+  const btnText = document.getElementById('btn-text');
+
+  // — UI: loading state —
+  btn.disabled = true;
+  spinner.classList.remove('hidden');
+  btnText.textContent = 'جارٍ المعالجة...';
+  showProgress(true);
+  setProgress(10, 'جارٍ رفع الصورة بأمان...');
+
+  // Save original preview for side-by-side comparison
+  document.getElementById('original-img').src = document.getElementById('preview-img').src;
+
+  try {
+    // Build multipart form data to send to OUR backend endpoint
+    const formData = new FormData();
+    formData.append('image_file', selectedFile, selectedFile.name);
+    formData.append('size', 'auto');
+    // If you add a bg_color picker to the UI, append it here:
+    // formData.append('bg_color', userSelectedColor);
+
+    setProgress(30, 'الذكاء الاصطناعي يحلل صورتك...');
+
+    // POST to our own Vercel serverless endpoint (NOT directly to remove.bg)
+    const response = await fetch('/api/remove-bg', {
+      method: 'POST',
+      body:   formData,
+      // No Authorization header needed — the key lives on the server
+    });
+
+    setProgress(75, 'جارٍ معالجة الخلفية...');
+
+    // Read rate-limit headers so we can surface warnings to the user
+    const remaining = response.headers.get('X-RateLimit-Remaining');
+    if (remaining !== null && parseInt(remaining, 10) < 10) {
+      showRateLimitBanner(remaining);
+    }
+
+    if (!response.ok) {
+      // Parse the error JSON returned by our serverless function
+      let errMsg = `خطأ في الخادم (${response.status})`;
+      try {
+        const errData = await response.json();
+        if (errData.error) errMsg = errData.error;
+      } catch { /* response wasn't JSON */ }
+      throw new Error(errMsg);
+    }
+
+    setProgress(90, 'جارٍ تجهيز الصورة النهائية...');
+
+    // The response body IS the PNG image
+    resultBlob = await response.blob();
+
+    // Verify we got an image back (not an unexpected text response)
+    if (!resultBlob.type.startsWith('image/')) {
+      const text = await resultBlob.text();
+      throw new Error(text || 'استجابة غير متوقعة من الخادم');
+    }
+
+    setProgress(100, 'اكتملت المعالجة بنجاح!');
+
+    // — Display result —
+    const resultUrl = URL.createObjectURL(resultBlob);
+    document.getElementById('result-img').src          = resultUrl;
+    document.getElementById('download-btn').href       = resultUrl;
+    document.getElementById('download-btn').download   =
+      'removed_bg_' + selectedFile.name.replace(/\.[^.]+$/, '') + '.png';
+
+    document.getElementById('result-container').classList.add('visible');
+    document.getElementById('result-container')
+            .scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    document.getElementById('reset-btn').classList.remove('hidden');
+
+    showToast('✅ تمت إزالة الخلفية بنجاح!', 'success');
+
+  } catch (err) {
+    console.error('[remove-bg] Error:', err);
+    showToast('❌ ' + (err.message || 'حدث خطأ أثناء المعالجة. حاول مجدداً.'), 'error');
+    setProgress(0, '');
+    showProgress(false);
+  } finally {
+    btn.disabled = false;
+    spinner.classList.add('hidden');
+    btnText.textContent = '✂ إزالة الخلفية مجدداً';
+    setTimeout(() => showProgress(false), 1800);
+  }
+}
+
+/* =============================================================================
+   COPY RESULT TO CLIPBOARD
+   ============================================================================= */
+async function copyResultToClipboard() {
+  if (!resultBlob) return;
+  try {
+    await navigator.clipboard.write([
+      new ClipboardItem({ 'image/png': resultBlob })
+    ]);
+    showToast('📋 تم نسخ الصورة إلى الحافظة', 'success');
+  } catch {
+    showToast('❌ متصفحك لا يدعم نسخ الصور مباشرة. استخدم زر التحميل', 'error');
+  }
+}
+
+/* =============================================================================
+   RESET
+   ============================================================================= */
+function resetTool() {
+  selectedFile = null;
+  resultBlob   = null;
+  document.getElementById('file-input').value    = '';
+  document.getElementById('drop-content').classList.remove('hidden');
+  document.getElementById('drop-preview').classList.add('hidden');
+  document.getElementById('remove-btn').disabled = true;
+  document.getElementById('btn-text').textContent = '✂ إزالة الخلفية الآن';
+  document.getElementById('result-container').classList.remove('visible');
+  document.getElementById('reset-btn').classList.add('hidden');
+  showProgress(false);
+  hideRateLimitBanner();
+}
+
+/* =============================================================================
+   PROGRESS BAR
+   ============================================================================= */
+function showProgress(visible) {
+  document.getElementById('progress-wrap').classList.toggle('hidden', !visible);
+}
+function setProgress(pct, label) {
+  document.getElementById('progress-fill').style.width = pct + '%';
+  document.getElementById('progress-pct').textContent  = pct + '%';
+  if (label) document.getElementById('progress-label').textContent = label;
+}
+
+/* =============================================================================
+   RATE LIMIT BANNER
+   ============================================================================= */
+function showRateLimitBanner(remaining) {
+  const banner = document.getElementById('rate-limit-banner');
+  document.getElementById('rate-limit-msg').textContent =
+    `تبقّى ${remaining} طلب معالجة فقط لهذا اليوم. يرجى الاستخدام بحكمة.`;
+  banner.classList.add('show');
+}
+function hideRateLimitBanner() {
+  document.getElementById('rate-limit-banner').classList.remove('show');
+}
+
+/* =============================================================================
+   TOAST
+   ============================================================================= */
+function showToast(msg, type = '') {
+  const toast = document.getElementById('toast');
+  toast.textContent = msg;
+  toast.className = 'show ' + type;
+  clearTimeout(toast._timer);
+  toast._timer = setTimeout(() => { toast.className = type; }, 3800);
+}
+
+/* =============================================================================
+   FAQ ACCORDION
+   ============================================================================= */
+function toggleFaq(questionEl) {
+  const item   = questionEl.closest('.faq-item');
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i => {
+    i.classList.remove('open');
+    i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+  });
+  if (!isOpen) {
+    item.classList.add('open');
+    questionEl.setAttribute('aria-expanded', 'true');
+  }
+}
+
+/* =============================================================================
+   CONTACT FORM (simulated submission)
+   ============================================================================= */
+function submitContact() {
+  const name    = document.getElementById('c-name').value.trim();
+  const email   = document.getElementById('c-email').value.trim();
+  const subject = document.getElementById('c-subject').value.trim();
+  const message = document.getElementById('c-message').value.trim();
+
+  if (!name || !email || !subject || !message) {
+    showToast('❌ يرجى ملء جميع الحقول المطلوبة', 'error'); return;
+  }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    showToast('❌ يرجى إدخال بريد إلكتروني صحيح', 'error'); return;
+  }
+  const form = document.getElementById('contact-form');
+  form.style.opacity = '0.5';
+  form.style.pointerEvents = 'none';
+  setTimeout(() => {
+    document.getElementById('contact-success').classList.remove('hidden');
+    form.remove();
+    showToast('✅ تم إرسال رسالتك بنجاح!', 'success');
+  }, 700);
+}
+</script>
+
+</body>
+</html>
